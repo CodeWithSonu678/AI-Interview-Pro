@@ -144,7 +144,7 @@ export const useInterview = () => {
 
     const token = localStorage.getItem("token");
     useEffect(() => {
-
+        if (!token) return;
         if (interviewId) {
             interviewReportById(interviewId)
         } else {
