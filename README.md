@@ -299,44 +299,6 @@ backend/
 
 ---
 
-# 📸 Screenshots
-
-## 🏠 Home Page
-
-![Home] [https://github.com/CodeWithSonu678/AI-Interview-Pro/blob/main/Screenshort/Home-page.png]
-
----
-
-## 🤖 AI Report
-
-> Add Screenshot Here
-
----
-
-## 📊 Dashboard
-
-> Add Screenshot Here
-
----
-
-## 💳 Razorpay Payment
-
-> Add Screenshot Here
-
----
-
-## 📧 Forgot Password
-
-> Add Screenshot Here
-
----
-
-## 📄 Resume PDF
-
-> Add Screenshot Here
-
----
-
 # 💡 Challenges Solved
 
 ✔ AI Prompt Engineering
