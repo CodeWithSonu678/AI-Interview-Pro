@@ -303,7 +303,7 @@ backend/
 
 ## 🏠 Home Page
 
-![Home] (https://github.com/CodeWithSonu678/AI-Interview-Pro/blob/main/Screenshort/Home-page.png)
+![Home] [https://github.com/CodeWithSonu678/AI-Interview-Pro/blob/main/Screenshort/Home-page.png]
 
 ---
 
