@@ -30,85 +30,108 @@
 
 # 📖 About The Project
 
-**AI Interview Pro** is an intelligent interview preparation platform that helps candidates prepare for real-world technical interviews.
+**AI Interview Pro** is an AI-powered interview preparation platform designed to help candidates prepare for technical interviews through personalized insights and intelligent analysis.
 
-Instead of practicing random questions, users simply provide:
+Users simply provide:
 
 * 📄 Resume
 * 💼 Job Description
 * ✍️ Self Description
 
-The application analyzes the information using **Google Gemini AI** and generates a personalized interview preparation report including technical questions, behavioral questions, skill-gap analysis, learning roadmap, and actionable improvement suggestions.
+The platform leverages **Google Gemini AI** to generate a comprehensive interview report that includes:
 
-The goal of this project is to provide a personalized interview preparation experience that feels like having an AI career mentor.
+* 🎯 Technical Interview Questions
+* 💬 HR & Behavioral Questions
+* 📊 Skill Gap Analysis
+* 📚 Personalized Learning Roadmap
+* 💡 Improvement Suggestions
+* 📈 Candidate Performance Insights
+
+Additionally, the platform offers secure authentication, password recovery via email, subscription payments, and downloadable resume PDFs for a complete interview preparation experience.
 
 ---
 
 # ✨ Features
 
-## 🤖 AI Powered Report
+## 🤖 AI Interview Analysis
 
-* AI-generated interview preparation report
-* Personalized technical questions
-* Behavioral interview questions
-* HR interview preparation
+* AI-generated interview preparation reports
+* Personalized technical interview questions
+* HR & behavioral interview questions
+* Skill-based feedback
 * Candidate profile analysis
-* AI-generated feedback
+* AI-powered improvement suggestions
 
 ---
 
 ## 📊 Skill Gap Analysis
 
 * Missing skills detection
-* Strength analysis
-* Weakness analysis
-* Improvement suggestions
+* Strength & weakness analysis
 * Personalized learning roadmap
+* Technology recommendations
+* Career improvement suggestions
 
 ---
 
 ## 📄 Resume Analysis
 
-* Upload Resume
-* Resume parsing
+* Resume Upload
+* Resume Parsing
 * ATS-friendly recommendations
-* Resume improvement insights
+* Resume improvement suggestions
 
 ---
 
 ## 💼 Job Description Matching
 
-* Job description analysis
-* Required skills extraction
+* Analyze Job Description
+* Extract required skills
 * Resume vs Job comparison
 * Missing technologies detection
+* Interview readiness analysis
 
 ---
 
-## 👤 Authentication
+## 🔐 Authentication & Security
 
-* Secure Registration
-* Login
+* Secure Registration & Login
 * Google Authentication
 * JWT Authentication
+* HTTP-Only Cookie Authentication
 * Protected Routes
+* Password Hashing using bcrypt
+* Forgot Password via Email
+* Secure Password Reset using **Nodemailer**
+* Time-Limited Reset Tokens
+* Logout with Token Blacklisting
+
+---
+
+## 💳 Payments
+
+* Razorpay Payment Gateway Integration
+* Secure Subscription Payments
+* Upgrade to Premium Plans
+* Payment Verification
 
 ---
 
 ## 📑 Report Management
 
-* Save Interview Reports
+* Save AI Reports
 * Recent Reports
 * View Previous Reports
 * Download Resume PDF
+* Report History
 
 ---
 
 ## 🎨 Modern UI
 
-* Responsive Design
+* Fully Responsive Design
 * Clean Dashboard
-* Professional Interface
+* Professional User Interface
 * Smooth User Experience
 * Mobile Friendly
 
@@ -133,8 +156,10 @@ The goal of this project is to provide a personalized interview preparation expe
 * Express.js
 * REST API
 * JWT Authentication
+* bcrypt
+* Nodemailer
+* Razorpay
 * Multer
-* Bcrypt
 
 ---
 
@@ -145,7 +170,7 @@ The goal of this project is to provide a personalized interview preparation expe
 
 ---
 
-## 🤖 AI
+## 🤖 Artificial Intelligence
 
 * Google Gemini AI
 
@@ -157,30 +182,29 @@ The goal of this project is to provide a personalized interview preparation expe
                User
                  │
                  ▼
-        Upload Resume
-       + Job Description
-      + Self Description
+      Resume + Job Description
+        + Self Description
                  │
                  ▼
-      Backend Validation
+        Backend Validation
                  │
                  ▼
-      Google Gemini AI
+         Google Gemini AI
                  │
                  ▼
-    AI Interview Analysis
+      AI Interview Analysis
                  │
                  ▼
-      Skill Gap Detection
+       Skill Gap Detection
                  │
                  ▼
- Personalized Interview Report
+  Personalized Interview Report
                  │
                  ▼
-      Store in MongoDB
+         Store in MongoDB
                  │
                  ▼
-     Display Beautiful Report
+      Display Beautiful Report
 ```
 
 ---
@@ -188,29 +212,35 @@ The goal of this project is to provide a personalized interview preparation expe
 # 🏗 Project Architecture
 
 ```text
-                 React + Vite
-                      │
-                      ▼
-                Express Server
-                      │
-     ┌────────────────┼───────────────┐
-     │                │               │
-     ▼                ▼               ▼
- Authentication    Gemini AI      MongoDB
-     │                │               │
-     └────────────────┼───────────────┘
-                      │
-                      ▼
-            Interview Report
+               React + Vite
+                    │
+                    ▼
+             Express Server
+                    │
+      ┌─────────────┼─────────────┐
+      │             │             │
+      ▼             ▼             ▼
+Authentication   Gemini AI    MongoDB
+      │             │             │
+      └─────────────┼─────────────┘
+                    │
+                    ▼
+           Interview Report
 ```
 
 ---
 
 # 🚀 Core Functionalities
 
-✅ Authentication
+✅ User Registration
 
-✅ Google Login
+✅ Secure Login
+
+✅ Google Authentication
+
+✅ Forgot Password via Email
+
+✅ Secure Password Reset
 
 ✅ Resume Upload
 
@@ -218,17 +248,21 @@ The goal of this project is to provide a personalized interview preparation expe
 
 ✅ Job Description Analysis
 
+✅ AI Interview Report Generation
+
 ✅ Skill Gap Detection
 
-✅ AI Interview Report
+✅ Technical Interview Questions
 
-✅ Technical Questions
+✅ HR & Behavioral Questions
 
-✅ Behavioral Questions
-
-✅ Learning Roadmap
+✅ Personalized Learning Roadmap
 
 ✅ Resume PDF Download
+
+✅ Razorpay Payment Integration
+
+✅ Premium Subscription
 
 ✅ Protected Dashboard
 
@@ -284,6 +318,18 @@ backend/
 
 ---
 
+## 💳 Razorpay Payment
+
+> Add Screenshot Here
+
+---
+
+## 📧 Forgot Password
+
+> Add Screenshot Here
+
+---
+
 ## 📄 Resume PDF
 
 > Add Screenshot Here
@@ -294,11 +340,17 @@ backend/
 
 ✔ AI Prompt Engineering
 
-✔ Authentication using JWT
+✔ Google Gemini AI Integration
 
-✔ Secure Cookie-based Login
+✔ Secure JWT Authentication
 
-✔ Resume File Handling
+✔ HTTP-Only Cookie Authentication
+
+✔ Forgot Password Email Flow
+
+✔ Razorpay Payment Integration
+
+✔ Resume File Upload
 
 ✔ REST API Design
 
@@ -306,11 +358,13 @@ backend/
 
 ✔ React Custom Hooks
 
-✔ Dynamic Report Generation
+✔ Dynamic AI Report Generation
 
 ✔ Responsive Dashboard Design
 
-✔ AI Response Handling
+✔ Secure Password Reset
+
+✔ Error Handling & Validation
 
 ---
 
@@ -318,13 +372,13 @@ backend/
 
 * 🎤 AI Voice Interview
 * 🎥 Video Mock Interview
-* 📊 Performance Analytics
-* 🏆 Leaderboard
+* 📊 Interview Performance Analytics
+* 🏆 Leaderboard & Achievements
 * 📅 Interview Scheduler
-* 🌎 Multi-language Support
-* 📱 Mobile App
-* 💳 Premium Subscription
+* 🌍 Multi-language Support
+* 📱 Mobile Application
 * 🤝 Recruiter Dashboard
+* 📄 AI Resume Builder
 
 ---
 
@@ -334,24 +388,22 @@ backend/
 
 **MERN Stack Developer | AI Enthusiast | Problem Solver**
 
-I enjoy building scalable web applications that solve real-world problems using modern technologies and Artificial Intelligence.
-
-I'm passionate about creating user-friendly products with clean architecture, reusable components, and optimized performance.
+Passionate about building scalable full-stack applications using the MERN Stack and Artificial Intelligence. I enjoy solving real-world problems with clean architecture, reusable components, and modern web technologies.
 
 ---
 
 # ⭐ Support
 
-If you found this project helpful, consider giving it a **⭐ Star** on GitHub.
+If you found this project helpful, consider giving it a ⭐ on GitHub.
 
-It motivates me to continue building impactful open-source projects.
+It motivates me to continue building impactful projects and sharing my work with the developer community.
 
 ---
 
 <p align="center">
 
-### 🚀 Thank You For Visiting AI Interview Pro ❤️
+## 🚀 Thank You For Visiting AI Interview Pro ❤️
 
-Made with ❤️ using React, Node.js, MongoDB & Google Gemini AI
+Made with ❤️ using React, Node.js, Express.js, MongoDB & Google Gemini AI.
 
 </p>
