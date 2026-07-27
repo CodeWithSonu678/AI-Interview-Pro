@@ -20,6 +20,12 @@ const Home = () => {
 
   const navigate = useNavigate();
 
+  useEffect(() => {
+    if (!user) return;
+
+    allInterviewReports();
+  }, [user]);
+
   //handle generate btn
   const handleGenerateReport = async () => {
 

@@ -142,15 +142,15 @@ export const useInterview = () => {
         }
     }
 
-    const token = localStorage.getItem("token");
-    useEffect(() => {
-        if (!token) return;
-        if (interviewId) {
-            interviewReportById(interviewId)
-        } else {
-            allInterviewReports()
-        }
-    }, [interviewId])
+
+    // useEffect(() => {
+    //     if (!user) return;
+    //     if (interviewId) {
+    //         interviewReportById(interviewId)
+    //     } else {
+    //         allInterviewReports()
+    //     }
+    // }, [interviewId])
 
     return { report, reports, loading,loadingMessage, generateInterviewReport, allInterviewReports, interviewReportById, generateResumePdf }
 }
