@@ -122,7 +122,7 @@ Additionally, the platform offers secure authentication, password recovery via e
 * Save AI Reports
 * Recent Reports
 * View Previous Reports
-* Download Resume PDF
+* Generate Professional Resume PDF using Puppeteer
 * Report History
 
 ---
@@ -159,6 +159,7 @@ Additionally, the platform offers secure authentication, password recovery via e
 * bcrypt
 * Nodemailer
 * Razorpay
+* Puppeteer
 * Multer
 
 ---
@@ -258,7 +259,7 @@ Authentication   Gemini AI    MongoDB
 
 ✅ Personalized Learning Roadmap
 
-✅ Resume PDF Download
+✅ Professional Resume PDF Generation (Puppeteer)
 
 ✅ Razorpay Payment Integration
 
@@ -349,6 +350,8 @@ backend/
 ✔ Forgot Password Email Flow
 
 ✔ Razorpay Payment Integration
+
+✔ Dynamic PDF Generation using Puppeteer
 
 ✔ Resume File Upload
 
