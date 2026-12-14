@@ -450,17 +450,16 @@ async function generateResumePdf({ resume, selfDescription, jobDescription }) {
 
                         CRITICAL LAYOUT & LENGTH RULES (MUST FOLLOW):
                         1. STRICTLY 1 PAGE ONLY: The entire resume MUST fit cleanly onto a SINGLE A4 page. Never let content spill onto a 2nd page.
-                        2. Strictly use ONLY the candidate's actual details provided in the Resume and Self Description. Do NOT invent fake companies, degrees, or metrics.
-                        3. Include a <style> tag inside the HTML with these exact compact rules:
+                        2. Include a <style> tag inside the HTML with these exact compact rules:
                            - * { box-sizing: border-box; margin: 0; padding: 0; }
                            - body { font-family: Arial, Helvetica, sans-serif; font-size: 9.5pt; line-height: 1.3; color: #222; }
                            - h1 { font-size: 16pt; margin-bottom: 2px; }
                            - h2 { font-size: 10.5pt; margin-top: 7px; margin-bottom: 3px; border-bottom: 1px solid #ccc; padding-bottom: 1px; text-transform: uppercase; }
                            - ul { padding-left: 14px; margin-bottom: 4px; }
                            - li { margin-bottom: 2px; }
-                        4. CONTENT COMPRESSION: Keep bullet points crisp and impact-focused (max 1-2 lines per bullet, 2-3 bullets per project/role). Summarize older or less relevant details so the total word count stays around 320-400 words.
-                        5. Use subtle, professional accent colors (like dark navy or slate) for headings/links while keeping the layout clean, human-written, and easily parsable by ATS systems.
-                        6. Return a JSON object with a single field "html" containing the complete valid HTML document.`
+                        3. CONTENT COMPRESSION: Keep bullet points crisp and impact-focused (max 1-2 lines per bullet, 2-3 bullets per project/role). Summarize older or less relevant details so the total word count stays around 320-400 words.
+                        4. Use subtle, professional accent colors (like dark navy or slate) for headings/links while keeping the layout clean, human-written, and easily parsable by ATS systems.
+                        5. Return a JSON object with a single field "html" containing the complete valid HTML document.`
     ;
 
   const response = await api.models.generateContent({
